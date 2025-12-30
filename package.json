@@ -1,0 +1,20 @@
+{
+  "name": "intro-to-backend",
+  "version": "1.0.0",
+  "description": "this my backend project",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/venkatanaveen2078909-rgb/intro-to-backend.git"
+  },
+  "author": "Venkata Naveen",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/venkatanaveen2078909-rgb/intro-to-backend/issues"
+  },
+  "homepage": "https://github.com/venkatanaveen2078909-rgb/intro-to-backend#readme"
+}
