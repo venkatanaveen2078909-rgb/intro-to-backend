@@ -1,11 +1,12 @@
 {
   "name": "intro-to-backend",
   "version": "1.0.0",
-  "description": "this my backend project",
-  "main": "index.js",
+  "description": "A clean Node.js + Express + MongoDB backend with JWT authentication",
+  "main": "backend/src/index.js",
   "type": "module",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "node backend/src/index.js",
+    "dev": "nodemon backend/src/index.js"
   },
   "repository": {
     "type": "git",
@@ -16,5 +17,15 @@
   "bugs": {
     "url": "https://github.com/venkatanaveen2078909-rgb/intro-to-backend/issues"
   },
-  "homepage": "https://github.com/venkatanaveen2078909-rgb/intro-to-backend#readme"
+  "homepage": "https://github.com/venkatanaveen2078909-rgb/intro-to-backend#readme",
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.2",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.9.5",
+    "nodemon": "^3.1.11"
+  }
 }
